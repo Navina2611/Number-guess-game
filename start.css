@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+body{
+    background-color: rgb(170, 255, 255);
+}
+h1{
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 5em;
+  display: flex;
+  margin-top: 250px;
+  justify-content: center;
+  align-items: center;
+}
+.btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease-in-out;
+    
+}
+.btn:hover {
+  transform: scale(1.5); 
+}
+button{
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px 20px;
+    font-size: 24px;
+    border-radius: 10px;
+    background-color: black;
+    color: whitesmoke;
+}
